@@ -5,7 +5,7 @@ export default function MusicPlayer() {
     if (typeof window !== "undefined") {
       const a = new Audio("/Simi - Ayo (Official Video) Song.mp3");
       a.loop = true;
-      a.volume = 0.8;
+      a.volume = 0.6;
       return a;
     }
     return null;
