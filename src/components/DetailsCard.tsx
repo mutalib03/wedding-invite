@@ -5,7 +5,7 @@ export default function DetailsCard() {
       "VERSION:2.0",
       "BEGIN:VEVENT",
       "SUMMARY:Ololade & Opeyemi Introduction Ceremony",
-      "LOCATION:Papa Ajao Nursery And Primary School, 67 Ladipo St, Mushin, Lagos State",
+      "LOCATION:Papa Ajao Nursery And Primary School, 91 Ladipo St, Mushin, Lagos State",
       "DESCRIPTION:Introduction Ceremony of Ololade & Opeyemi.",
       "DTSTART:20261212T100000Z",
       "DTEND:20261212T160000Z",
@@ -59,7 +59,7 @@ export default function DetailsCard() {
             </svg>
           </div>
           <span className="font-marcellus text-[0.85rem] tracking-wider text-purple-950 leading-relaxed max-w-[280px] font-bold">
-            Papa Ajao Nursery And Primary School, 67 Ladipo St<br /> Mushin, Lagos State.
+            Papa Ajao Nursery And Primary School, 91 Ladipo St<br /> Mushin, Lagos State.
           </span>
         </div>
       </div>

@@ -1,5 +1,5 @@
 export default function VenueMap() {
- const mapQuery = encodeURIComponent("Papa Ajao Nursery And Primary School, 67 Ladipo St, Mushin, Lagos State");
+ const mapQuery = encodeURIComponent("Papa Ajao Nursery And Primary School, 91 Ladipo St, Mushin, Lagos State");
 
   return (
     <div className="mb-14 text-center">
